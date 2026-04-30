@@ -1,0 +1,14 @@
+{
+  "components/CursorWrapper.jsx -> ./CustomCursor": {
+    "id": "components/CursorWrapper.jsx -> ./CustomCursor",
+    "files": [
+      "static/chunks/_app-pages-browser_components_CustomCursor_jsx.js"
+    ]
+  },
+  "components/SmoothScrollWrapper.jsx -> ./SmoothScroll": {
+    "id": "components/SmoothScrollWrapper.jsx -> ./SmoothScroll",
+    "files": [
+      "static/chunks/_app-pages-browser_components_SmoothScroll_jsx.js"
+    ]
+  }
+}
